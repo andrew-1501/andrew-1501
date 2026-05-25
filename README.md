@@ -1,4 +1,19 @@
-## Hi there 👋
+# Привет! 👋
+
+Меня зовут Андрей.
+
+## Обо мне
+- Изучаю HTML и CSS
+- Учусь создавать сайты
+- Работаю над лабораторными работами
+
+## Навыки
+- HTML
+- CSS
+- Python (начальный уровень)
+
+## Контакты
+GitHub: https://github.com/andrew-1501
 
 <!--
 **andrew-1501/andrew-1501** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
